@@ -59,7 +59,7 @@ function Dashboard() {
             © {new Date().getFullYear()} SGP - Todos os direitos reservados.
           </span>
           <span>
-            Desenvolvido por <strong>Algorise</strong>
+            Desenvolvido por <strong>Fabio Silva</strong>
           </span>
         </footer>
       </main>
