@@ -1,4 +1,4 @@
-\###SGP — Sistema de Gerenciamento de Projetos
+\#SGP — Sistema de Gerenciamento de Projetos
 
 
 
