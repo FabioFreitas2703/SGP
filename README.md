@@ -210,7 +210,23 @@ O frontend estará disponível em:
 
 O projeto utiliza H2 Database em memória, configurado para fins de estudo e desenvolvimento.
 
+## Acesso inicial ao sistema
 
+O SGP disponibiliza um usuário administrador padrão para facilitar o primeiro acesso à aplicação.
+
+**Credenciais de acesso:**
+
+| Campo | Informação |
+|---|---|
+| E-mail | admin@sgp.com |
+| Senha | Admin@123 |
+| Perfil | Administrador |
+
+**Importante:**
+- O administrador possui permissões para gerenciar usuários, projetos e tarefas.
+- Recomenda-se alterar a senha padrão após o primeiro acesso.
+- Essas credenciais são destinadas exclusivamente ao ambiente de estudo e demonstração.
+- Não utilize essas credenciais em ambientes de produção.
 
 ## Autor
 
