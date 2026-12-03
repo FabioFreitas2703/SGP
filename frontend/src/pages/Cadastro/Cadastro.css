@@ -1,0 +1,35 @@
+
+.cadastro-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px 0;
+}
+
+.cadastro-card {
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.cadastro-card .card-body {
+    padding: 30px;
+}
+
+.voltar-login {
+    color: #172B4D;
+    padding: 5px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.voltar-login:hover {
+    color: #29466F;
+    transform: translateX(-3px);
+}

@@ -1,0 +1,45 @@
+.projetos-container {
+    background: rgba(255, 255, 255, 0.94);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.projetos-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.projetos-topo h3 {
+    color: var(--color-primary);
+    font-size: 22px;
+    margin: 0;
+}
+
+.projetos-container table {
+    vertical-align: middle;
+}
+
+/* Fundo exclusivo da tela de Projetos */
+.projetos-page {
+    display: flex;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Cartão da lista de projetos */
+.projetos-container {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+}
+
+.excluir-button {
+    margin-left: 0.5rem;
+}

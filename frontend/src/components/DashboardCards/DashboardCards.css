@@ -1,0 +1,109 @@
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.07);
+    border: 1px solid rgba(23, 43, 77, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    min-width: 0;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(23, 43, 77, 0.12);
+}
+
+.dashboard-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-card-info {
+    min-width: 0;
+}
+
+.dashboard-card-info span {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.dashboard-card-info h3 {
+    color: #172B4D;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 8px 0 0;
+}
+
+.dashboard-card-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.dashboard-card-icon.azul {
+    background: #e8f0ff;
+    color: #2563eb;
+}
+
+.dashboard-card-icon.verde {
+    background: #e6f7ed;
+    color: #16a34a;
+}
+
+.dashboard-card-icon.roxo {
+    background: #f1eafe;
+    color: #7c3aed;
+}
+
+.dashboard-card-icon.vermelho {
+    background: #feecec;
+    color: #dc2626;
+}
+
+.dashboard-card-icon.amarelo {
+    background: #fff7df;
+    color: #d69e00;
+}
+
+.dashboard-card-description {
+    color: #94a3b8;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+    margin: 14px 0 0;
+}
+
+/* Tablets */
+@media (max-width: 1100px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 576px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+}

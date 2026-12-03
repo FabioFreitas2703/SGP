@@ -1,0 +1,150 @@
+
+.login-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 20px;
+}
+
+/* Camada escura sobre a imagem */
+.login-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 15, 35, 0.55);
+}
+
+/* Card de login */
+.login-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Conteúdo interno */
+.login-card .card-body {
+    padding: 40px 35px;
+}
+
+/* Identidade do SGP */
+.login-title {
+    color: #123b68;
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.login-subtitle {
+    color: #3d536e;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.login-heading {
+    color: #26384a;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+/* Campos */
+.login-card .form-label {
+    color: #34465a;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.login-card .form-control {
+    min-height: 48px;
+    border: 1px solid #dce3eb;
+    border-radius: 9px;
+    padding: 10px 14px;
+    background-color: #f8fafc;
+    font-size: 16px !important;
+}
+/* Corrige o tamanho do texto preenchido automaticamente pelo Chrome */
+.login-card .form-control:-webkit-autofill,
+.login-card .form-control:-webkit-autofill:hover,
+.login-card .form-control:-webkit-autofill:focus {
+    font-size: 16px !important;
+    -webkit-text-size-adjust: 100%;
+}
+
+.login-card .form-control:focus {
+    border-color: #2878c7;
+    box-shadow: 0 0 0 3px rgba(40, 120, 199, 0.15);
+    background-color: #fff;
+}
+
+/* Botão */
+.login-button {
+    min-height: 48px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #1769aa, #124477);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background: linear-gradient(135deg, #12558e, #0d345b);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 15px rgba(18, 68, 119, 0.25);
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .login-card .card-body {
+        padding: 30px 24px;
+    }
+
+    .login-title {
+        font-size: 2rem;
+    }
+}
+
+/*botao de cadastro*/
+.cadastro-button {
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 0.9rem; 
+    text-decoration: none; 
+}
+
+
+.esqueceu-senha {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -5px;
+    margin-bottom: 18px;
+}
+
+.esqueceu-senha button {
+    color: #172B4D;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.esqueceu-senha button:hover {
+    color: #29466F;
+    text-decoration: underline;
+}
+

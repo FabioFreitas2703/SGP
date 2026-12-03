@@ -1,0 +1,101 @@
+
+.usuarios-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    margin-top: 25px;
+}
+
+.usuarios-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.usuarios-topo h3 {
+    color: var(--primary-color);
+    font-size: 22px;
+    margin: 0;
+}
+
+.usuarios-formulario {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #dee2e6;
+}
+
+.usuarios-formulario h4 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.usuarios-formulario .form-label {
+    font-weight: 600;
+    color: #344054;
+}
+
+.usuarios-formulario .form-control {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.usuarios-container table {
+    vertical-align: middle;
+}
+
+.usuarios-container thead th {
+    background: var(--primary-color);
+    color: white;
+    white-space: nowrap;
+}
+
+.usuarios-container tbody td {
+    padding: 12px;
+}
+
+.usuarios-container .btn {
+    margin-right: 6px;
+}
+
+@media (max-width: 768px) {
+    .usuarios-container {
+        padding: 18px;
+    }
+
+    .usuarios-topo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .usuarios-formulario {
+        padding: 18px;
+    }
+}
+/* Indicadores visuais de status */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-ativo {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status-inativo {
+    background-color: #ffedd5;
+    color: #9a3412;
+}
+
+.status-bloqueado {
+    background-color: #fee2e2;
+    color: #991b1b;
+}

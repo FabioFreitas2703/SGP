@@ -1,0 +1,84 @@
+
+:root {
+    /* ==============================
+       CORES PRINCIPAIS
+    ============================== */
+
+    --color-primary: #172B4D;
+    --color-primary-light: #29466F;
+    --color-primary-dark: #102039;
+
+    --color-secondary: #3B82F6;
+    --color-accent: #06B6D4;
+
+    /* ==============================
+       CORES DE STATUS
+    ============================== */
+
+    --color-success: #198754;
+    --color-warning: #FFC107;
+    --color-danger: #DC3545;
+    --color-info: #0DCAF0;
+
+    /* ==============================
+       BACKGROUNDS
+    ============================== */
+
+    --bg-primary: #F4F6F9;
+    --bg-secondary: #FFFFFF;
+    --bg-sidebar: var(--color-primary);
+    --bg-card: #FFFFFF;
+    --bg-hover: #E9EEF5;
+
+    /* ==============================
+       TEXTOS
+    ============================== */
+
+    --text-primary: #172B4D;
+    --text-secondary: #52627A;
+    --text-muted: #8A94A6;
+    --text-light: #FFFFFF;
+
+    /* ==============================
+       BORDAS E SOMBRAS
+    ============================== */
+
+    --border-color: #DEE3EA;
+    --border-radius: 10px;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+    /* ==============================
+       ESPAÇAMENTOS
+    ============================== */
+
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 30px;
+
+    /* ==============================
+       TIPOGRAFIA
+    ============================== */
+
+    --font-family: 'Segoe UI', Arial, sans-serif;
+
+    
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
