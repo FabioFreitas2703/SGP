@@ -1,4 +1,4 @@
-\#SGP — Sistema de Gerenciamento de Projetos
+# SGP — Sistema de Gerenciamento de Projetos
 
 
 
@@ -6,7 +6,7 @@ Sistema web desenvolvido para gerenciamento de projetos, tarefas e usuários, co
 
 
 
-\## Sobre o projeto
+## Sobre o projeto
 
 
 
@@ -14,7 +14,7 @@ O SGP é uma aplicação Full Stack que permite administrar projetos, distribuir
 
 
 
-\## Funcionalidades
+## Funcionalidades
 
 
 
@@ -38,11 +38,11 @@ O SGP é uma aplicação Full Stack que permite administrar projetos, distribuir
 
 
 
-\## Tecnologias utilizadas
+## Tecnologias utilizadas
 
 
 
-\### Backend
+### Backend
 
 \- Java 21
 
@@ -62,7 +62,7 @@ O SGP é uma aplicação Full Stack que permite administrar projetos, distribuir
 
 
 
-\### Frontend
+### Frontend
 
 \- JavaScript
 
@@ -80,7 +80,7 @@ O SGP é uma aplicação Full Stack que permite administrar projetos, distribuir
 
 
 
-\## Estrutura do projeto
+## Estrutura do projeto
 
 
 
@@ -116,11 +116,11 @@ SGP/
 
 
 
-\## Como executar
+## Como executar
 
 
 
-\### Backend
+### Backend
 
 
 
@@ -156,7 +156,7 @@ O backend estará disponível em:
 
 
 
-\### Frontend
+### Frontend
 
 
 
@@ -212,7 +212,7 @@ O projeto utiliza H2 Database em memória, configurado para fins de estudo e des
 
 
 
-\## Autor
+## Autor
 
 
 
